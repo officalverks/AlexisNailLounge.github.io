@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8eeed">
+  <meta name="description" content="Alexis Nail Lounge — elevated nail care in Choctaw, Oklahoma. Book your next appointment.">
+  <title>Alexis Nail Lounge | Choctaw, Oklahoma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--blush:#f8eeed;--rose:#e9d2d0;--rose-deep:#bd8988;--wine:#68484b;--gold:#b99a65;--ink:#302629;--muted:#786c6d;--cream:#fffaf7;--white:#fff;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}button,a{ -webkit-tap-highlight-color:transparent}.announcement{background:var(--wine);color:#fff;text-align:center;padding:8px 16px;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,250,247,.94);backdrop-filter:blur(12px);border-bottom:1px solid #eaded9}.nav{max-width:1180px;margin:auto;padding:15px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:var(--serif);font-size:1.42rem;letter-spacing:.035em;color:var(--wine);line-height:1.1}.brand small{display:block;font-family:var(--sans);font-size:.57rem;letter-spacing:.31em;text-transform:uppercase;color:var(--gold);text-align:center;margin-top:5px}.navlinks{display:flex;align-items:center;gap:29px;font-size:.82rem;color:#5f5051}.navlinks a:hover{color:var(--rose-deep)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--wine);color:white;border:1px solid var(--wine);padding:13px 23px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.nav-cta:hover,.btn:hover{background:#4e3538;transform:translateY(-2px)}.btn-outline{background:transparent;color:var(--wine)}.btn-outline:hover{color:#fff}.menu-toggle{display:none;background:none;border:0;color:var(--wine);font-size:1.7rem}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.02fr .98fr;background:var(--blush)}.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:85px max(7vw,40px) 85px max(calc((100vw - 1180px)/2),7vw)}.eyebrow{font-size:.7rem;letter-spacing:.27em;text-transform:uppercase;color:var(--gold);font-weight:700}.hero h1{font-family:var(--serif);font-size:clamp(3.6rem,6.5vw,6.6rem);line-height:1.02;font-weight:400;letter-spacing:-.04em;margin:20px 0}.hero h1 em{color:var(--rose-deep);font-weight:400}.hero p{max-width:450px;color:#716365;font-size:1rem;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-image{min-height:560px;position:relative;overflow:hidden}.hero-image img{height:100%;position:absolute;inset:0}.hero-image:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.65);pointer-events:none}.hero-note{position:absolute;bottom:42px;left:42px;background:rgba(255,250,247,.92);padding:15px 22px;color:var(--wine);font-family:var(--serif);font-size:1.15rem;z-index:1}
+    .trust{display:flex;justify-content:center;gap:70px;flex-wrap:wrap;padding:22px 20px;background:#fff;border-bottom:1px solid #f0e5e0;color:#8a7777;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}.trust span:before{content:"✧";color:var(--gold);margin-right:10px}
+    section{scroll-margin-top:88px}.section{max-width:1180px;margin:auto;padding:100px 26px}.section-head{text-align:center;max-width:650px;margin:0 auto 48px}.section-head h2,.about-copy h2,.booking-copy h2{font:400 clamp(2.4rem,4vw,3.7rem)/1.12 var(--serif);color:var(--wine);margin:12px 0}.section-head p{color:var(--muted);margin:14px auto 0;max-width:540px}.services{background:#fff}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:28px 25px;border:1px solid #eddfdb;background:#fffaf8;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.service:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 14px 35px #67484b0d}.service h3{font:500 1.35rem var(--serif);margin:0;color:var(--wine)}.service p{font-size:.83rem;color:var(--muted);margin:8px 0 16px}.price{font:500 1.3rem var(--serif);color:var(--gold)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.about-photo{height:550px;position:relative}.about-photo img{height:100%}.about-photo:after{content:"";position:absolute;inset:16px;border:1px solid #ffffffa8}.about-copy p{color:var(--muted);margin:18px 0}.signature{font:italic 1.4rem var(--serif);color:var(--rose-deep);margin-top:26px}
+    .gallery{background:var(--blush)}.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:13px}.gallery-grid img{height:100%;transition:transform .5s}.gallery-grid a{overflow:hidden}.gallery-grid a:hover img{transform:scale(1.05)}.gallery-grid a:first-child{grid-row:span 2}.gallery-grid a:nth-child(4){grid-column:span 2}
+    .booking{background:#fff}.booking-panel{background:var(--blush);display:grid;grid-template-columns:1fr auto;align-items:center;gap:35px;padding:55px 60px}.booking-copy p{color:var(--muted);max-width:600px}.booking-actions{display:flex;flex-direction:column;gap:12px;min-width:210px}.booking-note{font-size:.76rem;color:#897b7b;margin-top:13px}
+    .contact{background:#f6eae8}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.contact-copy p{color:var(--muted)}.contact-details{display:grid;gap:18px;margin-top:30px}.contact-item{display:flex;gap:14px;align-items:flex-start}.contact-icon{color:var(--gold);font-size:1.2rem}.contact-item strong{display:block;color:var(--wine);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}.contact-item span{color:var(--muted);font-size:.9rem}.contact-card{background:var(--cream);padding:34px;border:1px solid #ead9d4}.contact-card h3{font:400 1.8rem var(--serif);color:var(--wine);margin:0 0 12px}.contact-card p{font-size:.9rem;color:var(--muted)}.contact-card a{color:var(--wine);text-decoration:underline;text-underline-offset:4px}
+    footer{background:#493638;color:#f9eeeb;padding:30px 25px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{font:1.2rem var(--serif)}footer small{color:#d6c4c0;font-size:.75rem}.backtop{color:#e8d0cb;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}
+    @media(max-width:800px){.nav{padding:13px 20px}.menu-toggle{display:block}.nav-cta{display:none}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:20px 25px 25px;flex-direction:column;align-items:flex-start;gap:17px;border-bottom:1px solid #eaded9}.navlinks.open{display:flex}.hero{grid-template-columns:1fr}.hero-copy{padding:72px 27px 58px}.hero-image{min-height:430px}.trust{gap:15px 30px}.section{padding:75px 22px}.service-grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:38px}.about-photo{height:420px;order:2}.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:190px}.gallery-grid a:nth-child(4){grid-column:span 1}.booking-panel{grid-template-columns:1fr;padding:38px 27px}.booking-actions{flex-direction:row;flex-wrap:wrap}.contact-grid{grid-template-columns:1fr;gap:35px}}
+    @media(max-width:480px){.brand{font-size:1.2rem}.hero h1{font-size:3.55rem}.hero-image{min-height:360px}.trust{font-size:.62rem;letter-spacing:.1em}.service-grid{grid-template-columns:1fr}.service{min-height:130px}.gallery-grid{grid-auto-rows:155px;gap:8px}.about-photo{height:340px}.booking-actions{flex-direction:column}.booking-actions .btn{width:100%}.footer-inner{justify-content:center;text-align:center}}
+  </style>
+</head>
+<body>
+  <!-- QUICK EDIT: update business details, email, booking URL and service prices in this file. -->
+  <div class="announcement">A little luxury, a lot of self-care · Choctaw, Oklahoma</div>
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home">Alexis Nail Lounge<small>Beauty · Detail · Elegance</small></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="navlinks" id="navLinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#about">Our Story</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#booking">Book an Appointment</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">Your moment of beauty</span>
+        <h1>Beauty is in<br>the <em>Details.</em></h1>
+        <p>Thoughtful details. Beautiful finishes. A little time set aside just for you. Discover your next favorite nail look at Alexis Nail Lounge.</p>
+        <div class="hero-actions"><a class="btn" href="#booking">Book Your Visit</a><a class="btn btn-outline" href="#services">Explore Services</a></div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1400&q=88" alt="Elegant nude manicure with polished natural nails">
+        <div class="hero-note">A beautiful detail, just for you.</div>
+      </div>
+    </section>
+    <div class="trust"><span>Elevated nail care</span><span>Beautiful details</span><span>Your time to unwind</span></div>
+    <section class="services" id="services">
+      <div class="section">
+        <div class="section-head"><span class="eyebrow">The service menu</span><h2>Made to make you feel beautiful.</h2><p>From timeless essentials to a little extra artistry, find the service that feels like you.</p></div>
+        <div class="service-grid">
+          <article class="service"><div><h3>Acrylic Full Set</h3><p>Beautiful length and shape, finished your way.</p></div><span class="price">$55+</span></article>
+          <article class="service"><div><h3>Acrylic Fill</h3><p>Refresh your set and keep your look flawless.</p></div><span class="price">$40+</span></article>
+          <article class="service"><div><h3>Gel-X Extensions</h3><p>Lightweight extensions with a sleek, polished finish.</p></div><span class="price">$60+</span></article>
+          <article class="service"><div><h3>Gel Manicure</h3><p>Glossy color and a lasting, salon-fresh look.</p></div><span class="price">$40+</span></article>
+          <article class="service"><div><h3>Classic Manicure</h3><p>A clean, timeless manicure and a little reset.</p></div><span class="price">$30+</span></article>
+          <article class="service"><div><h3>Nail Art</h3><p>Personalized details to make your set one of a kind.</p></div><span class="price">$15+</span></article>
+        </div>
+        <p style="text-align:center;color:#8b7b7b;font-size:.78rem;margin:25px 0 0">Prices are starting prices. Final pricing may vary by length, design, and additional services.</p>
+      </div>
+    </section>
+    <section id="about">
+      <div class="section about">
+        <div class="about-photo"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1100&q=85" alt="Beautiful manicure detail in a soft neutral palette"></div>
+        <div class="about-copy"><span class="eyebrow">A little about us</span><h2>Beauty, with a personal touch.</h2><p>Welcome to Alexis Nail Lounge, your place in Choctaw, Oklahoma to slow down, feel cared for, and leave with nails you love.</p><p>We believe the best beauty moments are found in the details: the shape, the finish, the tiny touch that makes a look yours. Our goal is to make every visit feel welcoming, relaxing, and worth looking forward to.</p><div class="signature">We can't wait to see you.</div></div>
+      </div>
+    </section>
+    <section class="gallery" id="gallery">
+      <div class="section">
+        <div class="section-head"><span class="eyebrow">The inspiration edit</span><h2>Little works of art.</h2><p>Explore a few looks to inspire your next appointment. Replace these sample images with your own salon photos whenever you're ready.</p></div>
+        <div class="gallery-grid">
+          <a href="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=90" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=85" alt="Neutral manicure inspiration"></a>
+          <a href="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1200&q=90" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=85" alt="Elegant nail polish detail"></a>
+          <a href="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1200&q=90" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=85" alt="Nail art inspiration"></a>
+          <a href="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1200&q=90" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=85" alt="Soft pink manicure inspiration"></a>
+          <a href="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=90" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=85" alt="Glossy manicure inspiration"></a>
+        </div>
+      </div>
+    </section>
+    <section class="booking" id="booking">
+      <div class="section">
+        <div class="booking-panel">
+          <div class="booking-copy"><span class="eyebrow">Your next appointment</span><h2>Make time for beautiful.</h2><p>Ready for your next set? Book online at a time that works for you. Choose your service and appointment details through our secure Square booking page.</p><p class="booking-note">Online booking is handled by Square. You can update the booking link below after your Square Appointments page is ready.</p></div>
+          <div class="booking-actions"><a class="btn" id="bookingLink" href="https://squareup.com/appointments/book/" target="_blank" rel="noopener">Book with Square ↗</a><a class="btn btn-outline" href="#contact">Contact the Lounge</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="section contact-grid">
+        <div class="contact-copy"><span class="eyebrow">We'd love to hear from you</span><h2 style="font:400 clamp(2.5rem,4vw,3.6rem)/1.12 var(--serif);color:var(--wine);margin:12px 0">Let's get in touch.</h2><p>Questions about a service, a design idea, or your upcoming visit? Send us an email and we'll be happy to help.</p>
+          <div class="contact-details">
+            <div class="contact-item"><span class="contact-icon">⌖</span><div><strong>Find us</strong><span>Choctaw, Oklahoma</span></div></div>
+            <div class="contact-item"><span class="contact-icon">✉</span><div><strong>Email</strong><span><a id="emailText" href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></span></div></div>
+          </div>
+        </div>
+        <div class="contact-card"><h3>A note to the lounge</h3><p>For the quickest response, email us with the service you're interested in and a few dates or times that work for you.</p><a id="emailButton" href="mailto:YOUR-EMAIL@example.com?subject=Alexis%20Nail%20Lounge%20Inquiry">Email Alexis Nail Lounge ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><div><div class="footer-brand">Alexis Nail Lounge</div><small>Choctaw, Oklahoma · Beauty is in the Details.</small></div><small>© <span id="year"></span> Alexis Nail Lounge. All rights reserved.</small><a class="backtop" href="#home">Back to top ↑</a></div></footer>
+  <script>
+    // EDIT THESE TWO VALUES once you have your Square booking URL and salon email.
+    const SALON_EMAIL = "YOUR-EMAIL@example.com";
+    const SQUARE_BOOKING_URL = "https://squareup.com/appointments/book/";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const bookingLink = document.getElementById("bookingLink");
+    bookingLink.href = SQUARE_BOOKING_URL;
+    const emailHref = "mailto:" + SALON_EMAIL;
+    document.getElementById("emailText").textContent = SALON_EMAIL;
+    document.getElementById("emailText").href = emailHref;
+    document.getElementById("emailButton").href = emailHref + "?subject=Alexis%20Nail%20Lounge%20Inquiry";
+    const toggle = document.getElementById("menuToggle"), links = document.getElementById("navLinks");
+    toggle.addEventListener("click", () => { const open = links.classList.toggle("open"); toggle.setAttribute("aria-expanded", open); toggle.textContent = open ? "×" : "☰"; });
+    links.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { links.classList.remove("open"); toggle.setAttribute("aria-expanded","false"); toggle.textContent="☰"; }));
+  </script>
+</body>
+</html>
